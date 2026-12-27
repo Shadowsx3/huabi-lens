@@ -9,4 +9,4 @@ A warm, hand-built Android companion for reading Japanese, Korean and Chinese in
 
 This repository holds the landing page and release downloads. The app's source code lives in `Shadowsx3/huabi-lens-app`.
 
-No games, ROMs, BIOS, firmware or console keys are included. The current release is Huabi Lens 4.3.0 (`v4.3.0-huabi.1`).
+No games, ROMs, BIOS, firmware or console keys are included. The current release is Huabi Lens 4.4.0 (`v4.4.0-huabi.1`).
