@@ -7,6 +7,6 @@
 window.HUABI_SITE = {
   downloadUrl: "https://github.com/Shadowsx3/huabi-lens/releases/latest/download/Huabi-Lens-release.apk",
   releasesUrl: "https://github.com/Shadowsx3/huabi-lens/releases",
-  sourceUrl: "",
+  sourceUrl: "https://github.com/Shadowsx3/huabi-lens-app",
   supportEmail: ""
 };
